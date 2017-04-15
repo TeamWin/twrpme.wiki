@@ -1,2 +1,2 @@
-Welcome to the twrpme wiki!
-Hay people ..nwby..what hwll./I'll try ..100%..
+# This wiki is empty
+Check out these links for TWRP related content: https://twrp.me/
